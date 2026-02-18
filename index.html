@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JimsDev | Portfolio</title>
+    <meta name="description" content="JimsDev – Graphisme et bots Discord avec style pro et animations.">
+    <link rel="icon" href="images/jimsdev.png">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <nav class="site-nav">
+        <div class="logo-container">
+            <a href="#"><img src="images/jimsdev.png" alt="Logo"></a>
+        </div>
+        <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <div class="nav-links">
+            <a href="#bots">Bots</a>
+            <a href="#design">Design</a>
+            <a href="#contact">Contact</a>
+            <a href="https://discord.gg/46tgjNxuuA" target="_blank" class="btn-commande">Commander</a>
+        </div>
+    </nav>
+
+    <header class="hero-banner">
+        <div class="hero-content">
+            <h1>JIM'S DEVELOPMENT</h1>
+            <p>Graphisme & Bot Discord</p>
+            <div class="hero-line"></div>
+            <div class="hero-stats">
+                <div class="stat-item"><span class="stat-value">50+</span><span class="stat-label">Clients</span></div>
+                <div class="stat-item"><span class="stat-value">120+</span><span class="stat-label">Projets</span></div>
+                <div class="stat-item"><span class="stat-value">24/7</span><span class="stat-label">Support</span></div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <h2 id="bots" class="category-title">01. Développement Bot</h2>
+        <div class="gallery">
+            <div class="work-card reveal" data-title="Système Ticket" data-images="images/systemeticket.png" data-desc="Gestion de support." data-price="3€/mois">
+                <div class="img-container"><img loading="lazy" src="images/systemeticket.png"></div>
+                <div class="work-info">Support Ticket</div>
+            </div>
+            <div class="work-card reveal" data-title="Protection Anti-Raid" data-images="images/botprotect.png" data-desc="Sécurité avancée." data-price="5€/mois">
+                <div class="img-container"><img loading="lazy" src="images/botprotect.png"></div>
+                <div class="work-info">Anti-Raid</div>
+            </div>
+        </div>
+
+        <h2 id="design" class="category-title">02. Design Graphique</h2>
+        <div class="gallery">
+            <div class="work-card reveal" data-title="JimsDev Previews" data-folder="images/logo" data-prefix="logo" data-ext=".png" data-desc="Previews de mes derniers Logo." data-price="5€/unité">
+                <div class="img-container"><img loading="lazy" src="images/logo.png"></div>
+                <div class="work-info">Logo (Voir Previews)</div>
+            </div>
+            <div class="work-card reveal" data-title="JimsDev Previews" data-folder="images/affiches" data-prefix="affiche" data-ext=".png" data-desc="Previews de mes dernieres affiches." data-price="8€/unité">
+                <div class="img-container"><img loading="lazy" src="images/affiches.png"></div>
+                <div class="work-info">Affiches (Voir Previews)</div>
+            </div>
+            <div class="work-card reveal" data-title="JimsDev Previews" data-folder="images/bannièrediscord" data-prefix="discord" data-ext=".png" data-desc="Previews de mes dernieres bannières." data-price="7€/unité">
+                <div class="img-container"><img loading="lazy" src="images/bannièrediscord.png"></div>
+                <div class="work-info">Bannières discord (Voir Previews)</div>
+            </div>
+        </div>
+
+        <section id="contact" class="contact-section reveal">
+            <h2 class="category-title">03. Contact</h2>
+            <div class="contact-card">
+                <p>Discutons de votre projet</p>
+                <a href="https://discord.gg/46tgjNxuuA" target="_blank" class="btn-commande">Me contacter sur Discord</a>
+            </div>
+        </section>
+    </div>
+
+    <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc" onclick="closeModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <div id="modalImagesContainer" class="modal-images-list">
+                <button class="modal-nav modal-prev" aria-label="Image précédente">‹</button>
+                <button class="modal-nav modal-next" aria-label="Image suivante">›</button>
+            </div>
+            <div class="modal-dots" id="modalDots" role="tablist" aria-label="Navigation des images"></div>
+            <h3 id="modalTitle"></h3>
+            <div id="modalPrice"></div>
+            <p id="modalDesc"></p>
+            <a href="https://discord.gg/46tgjNxuuA" target="_blank" class="btn-commande">Commander</a>
+        </div>
+    </div>
+
+    <footer>JimsDev &copy; 2026</footer>
+
+    <button class="scroll-top" aria-label="Haut de page">↑</button>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
